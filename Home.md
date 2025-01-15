@@ -1,9 +1,8 @@
-<div align="center">
- <img src="./assets/svgs/katsu.svg" alt="Logo">
- <p align="center"><strong>Welcome to the Katsu Monorepo Documentation</strong></p>
-</div>
+[[assets/svgs/katsu.svg]]
 
-# Overview
+# Welcome to the Katsu Monorepo Documentation
+
+## Overview
 
 This repository serves as the central hub for managing several frontend applications within the Katsu ecosystem.
 
