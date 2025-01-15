@@ -37,14 +37,14 @@ Here is what you need to be able to run Katsu-web-mono
 
 1. Go to the application folder 
 
-#### Agency Banking
+ - **Agency Banking**
 
    ```sh
    cd apps/agency-banking
    ```
 
 
-#### Back Office
+ -  **Back Office**
 
     ```sh
     cd apps/backoffice
