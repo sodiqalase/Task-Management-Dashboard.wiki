@@ -45,8 +45,8 @@ Here is what you need to be able to run Katsu-web-mono
 2. Go to the application folder (Back Office)
 
     ```sh
-  cd apps/backoffice
-   ```
+    cd apps/backoffice
+    ```
 
 
 3. Set up your `.env` file
