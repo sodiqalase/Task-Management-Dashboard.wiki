@@ -35,21 +35,23 @@ Here is what you need to be able to run Katsu-web-mono
 
 #### You can run any of the application individually by following these simple steps:
 
-1. Go to the application folder (Agency Banking)
+1. Go to the application folder 
+
+#### Agency Banking
 
    ```sh
    cd apps/agency-banking
    ```
 
 
-2. Go to the application folder (Back Office)
+#### Back Office
 
     ```sh
     cd apps/backoffice
     ```
 
 
-3. Set up your `.env` file
+2. Set up your `.env` file
 
     - Create a `.env` file
     - Duplicate the contents of `.env.example` to your newly created `.env` file and supply the environment variables values i.e NEXT_PUBLIC_ENV_NAME = ENV_VALUE
