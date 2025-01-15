@@ -33,9 +33,7 @@ Here is what you need to be able to run Katsu-web-mono
 
 ## Running Applications individually
 
-You can run any of the application individually by following these simple steps:
-
-
+#### You can run any of the application individually by following these simple steps:
 
 1. Go to the application folder (Agency Banking)
 
@@ -44,29 +42,17 @@ You can run any of the application individually by following these simple steps:
    ```
 
 
-1. Go to the application folder (Back Office)
+2. Go to the application folder (Back Office)
 
     ```sh
   cd apps/backoffice
    ```
 
 
-2. Set up your `.env` file
+3. Set up your `.env` file
 
     - Create a `.env` file
     - Duplicate the contents of `.env.example` to your newly created `.env` file and supply the environment variables values i.e NEXT_PUBLIC_ENV_NAME = ENV_VALUE
 
 
-
-
-
-
-
-
-
-4. Set up your `.env` file
-
-   - Duplicate `.env.example` to `.env`
-   - Use `openssl rand -base64 32` to generate a key and add it under `NEXTAUTH_SECRET` in the `.env` file.
-   - Use `openssl rand -base64 32` to generate a key and add it under `CALENDSO_ENCRYPTION_KEY` in the `.env` file.
 
