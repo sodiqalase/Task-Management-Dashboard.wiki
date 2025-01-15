@@ -22,9 +22,9 @@ This Next.js dashboard is designed for Katsu agents, offering the following func
 
 ### Katsu Admin Backoffice 
 
-This is a multi plaform Next.js dashboard designed for administrative operations of Katsu agency banking, Katsu Micro-finance bank, Trace and Sabi offering the following functionalities:
+This multi-platform dashboard is specifically designed to support the admin operations of Katsu Agency Banking, Katsu Microfinance Bank, Trace, and Sabi, providing the following functionalities:
 
-- Admin Login
+- Login
 - Analytics
 - Transaction Management
 - Customer/Agent Management
