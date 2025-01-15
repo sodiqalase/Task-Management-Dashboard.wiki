@@ -1,7 +1,5 @@
-[[assets/svgs/katsu.svg]]
-
 <div align="center">
-
+ <img src="./assets/svgs/katsu.svg" alt="Logo">
   <p align="center">Katsu Mono-Repo Documentation</p>
 
   <p align="center">
