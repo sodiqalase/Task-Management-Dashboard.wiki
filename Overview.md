@@ -1,5 +1,6 @@
-# Overview
-This repository is a monorepo that contains Next.js applications and shared packages. It is structured to facilitate scalability, maintainability, and code reuse across the applications.
+# Introduction
+
+This repository is a monorepo containing Next.js applications and shared packages. It is structured to facilitate scalability, maintainability, and code reuse across the applications.
 
 ## Built With
 
