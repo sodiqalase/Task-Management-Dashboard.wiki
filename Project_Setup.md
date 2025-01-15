@@ -35,12 +35,16 @@ Here is what you need to be able to run Katsu-web-mono
 
 You can run any of the application individually by following these simple steps:
 
-1. Go to the application folder (use the appropriate command below based on the application you intend to run)
+
+
+1. Go to the application folder (Agency Banking)
 
    ```sh
    cd apps/agency-banking
    ```
 
+
+1. Go to the application folder (Back Office)
 
     ```sh
   cd apps/backoffice
