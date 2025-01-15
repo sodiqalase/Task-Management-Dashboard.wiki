@@ -1,4 +1,4 @@
-[[assets/svgs/katsu.svg]]
+[[images/katsu.jpg]]
 
 # Welcome to the Katsu Monorepo Documentation
 
