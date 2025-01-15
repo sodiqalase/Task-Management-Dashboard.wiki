@@ -1,3 +1,5 @@
+[[assets/svgs/katsu-logo.svg]]
+
 <p align="center">
 
    <img src="./assets/svgs/katsu-logo.svg" alt="Logo">
