@@ -7,7 +7,7 @@
 
 This repository serves as the central hub for managing several frontend applications within the Katsu ecosystem.
 
-####  Projects
+##  Projects
 
 This repository currently hosts the following projects:
 
