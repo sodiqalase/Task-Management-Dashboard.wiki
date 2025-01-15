@@ -1,4 +1,4 @@
-[[assets/svgs/katsu-logo.svg]]
+[[assets/svgs/katsu.svg]]
 
 <div align="center">
 
