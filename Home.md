@@ -2,6 +2,14 @@
 
 # Welcome to the Katsu Monorepo Documentation
 
+## Table of Contents
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Development](#development)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+
 ## Overview
 
 This repository serves as the central hub for managing several frontend applications within the Katsu ecosystem.
