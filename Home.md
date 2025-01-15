@@ -1,11 +1,8 @@
 [[assets/svgs/katsu-logo.svg]]
 
-<p align="center">
+<div align="center">
 
-   <img src="./assets/svgs/katsu-logo.svg" alt="Logo">
-
-
-  <h3 align="center">Katsu Mono-Repo Documentation</h3>
+  <p align="center">Katsu Mono-Repo Documentation</p>
 
   <p align="center">
     The open-source Calendly successor.
@@ -21,4 +18,4 @@
     ·
     <a href="https://cal.com/roadmap">Roadmap</a>
   </p>
-</p>
+</div>
